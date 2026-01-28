@@ -1,0 +1,32 @@
+{
+  "name": "cupcake-maroon",
+  "displayName": "Cupcake Maroon",
+  "description": "A warm, cozy VS Code theme with berry wine, cherry glow, and cream tones   (˶˃𐃷˂˶)",
+  "version": "1.0.0",
+  "publisher": "cupcake",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cupcake Maroon",
+        "uiTheme": "vs",
+        "path": "./themes/Cupcake Maroon-color-theme.json"
+      },
+      {
+        "label": "Cupcake Maroon Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Cupcake Maroon Dark-color-theme.json"
+      },
+      {
+        "label": "Cupcake Maroon High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/Cupcake Maroon High Contrast-color-theme.json"
+      }
+    ]
+  }
+}
